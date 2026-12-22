@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Geriatria em Campinas | Centro Integrado de Geriatria</title>
+<meta name="description" content="Geriatria e gerontologia em Campinas (Cambuí): consulta e acompanhamento para a melhor idade, com hora marcada. Agende pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Geriatria em Campinas | Centro Integrado de Geriatria">
+<meta property="og:description" content="Geriatria e gerontologia em Campinas (Cambuí): consulta e acompanhamento para a melhor idade, com hora marcada. Agende pelo WhatsApp.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f5f5f7; --card:#ffffff; --ink:#1d1d1f; --muted:#6e6e73;
+    --accent:#0066cc; --accent-dark:#004c99; --line:rgba(0,0,0,.08);
+    --radius:24px; --ease:cubic-bezier(0.16,1,0.3,1);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
+  .skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:12px 18px;z-index:60;border-radius:0 0 14px 0;font-weight:600;text-decoration:none}
+  .skip-link:focus{left:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",Inter,system-ui,"Segoe UI",Roboto,sans-serif;line-height:1.55;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;padding-bottom:0}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  img{display:block;max-width:100%}
+  a{color:var(--accent)}
+  section[id]{scroll-margin-top:128px}
+
+  /* ===== Header em vidro + chips de categorias ===== */
+  header.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.72);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);border-bottom:1px solid var(--line)}
+  .top-in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+  .brand{font-weight:700;font-size:17px;color:var(--ink);text-decoration:none;line-height:1.2}
+  .brand small{display:block;font-weight:400;font-size:11px;color:var(--muted)}
+  .top-actions{display:flex;align-items:center;gap:10px}
+  .top-phone{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;min-height:44px;padding:0 6px}
+  .top-phone svg{width:16px;height:16px}
+  @media (max-width:640px){ .top-phone span{display:none} .top-phone{padding:0 10px} }
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:12px 20px;border-radius:999px;border:1px solid var(--accent);min-height:48px;transition:transform .25s var(--ease),background .25s var(--ease);cursor:pointer}
+  .btn:hover{background:var(--accent-dark);transform:translateY(-1px)}
+  .btn:active{transform:scale(.98)}
+  .btn-glass{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);color:#fff;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+  .btn-glass:hover{background:rgba(255,255,255,.28)}
+  .btn-sm{min-height:44px;padding:10px 18px;font-size:14px}
+  .chips{border-top:1px solid var(--line)}
+  .chips-in{display:flex;gap:8px;overflow-x:auto;padding:10px 20px 12px;scroll-snap-type:x mandatory;scrollbar-width:none;max-width:1120px;margin:0 auto}
+  .chips-in::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;scroll-snap-align:start;display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:rgba(0,0,0,.05);color:var(--ink);text-decoration:none;font-size:14px;font-weight:500;transition:background .2s var(--ease)}
+  .chip:hover{background:rgba(0,0,0,.1)}
+  .chip.primary{background:var(--accent);color:#fff}
+
+  /* ===== Hero em mídia com texto sobreposto ===== */
+  .hero{padding:20px 0 8px}
+  .hero-card{position:relative;border-radius:28px;overflow:hidden;min-height:540px;display:flex;align-items:flex-end;color:#fff;isolation:isolate}
+  .hero-card img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+  .hero-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,20,.08) 40%,rgba(10,14,20,.78) 100%);z-index:-1}
+  .hero-txt{padding:28px 28px 30px;max-width:640px}
+  .pill{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(10px);color:#fff;font-size:12px;font-weight:600;letter-spacing:.02em;padding:7px 13px;border-radius:999px;margin-bottom:16px}
+  h1{font-size:clamp(30px,4.6vw,46px);line-height:1.08;letter-spacing:-0.02em;font-weight:700;margin-bottom:14px}
+  h1 .accent-word{color:#8ec5ff}
+  .hero-txt p{color:rgba(255,255,255,.9);font-size:16px;margin-bottom:22px;max-width:36em}
+  .hero-actions{display:flex;gap:10px;flex-wrap:wrap}
+  @media (max-width:640px){ .hero-card{min-height:520px} .hero-txt{padding:22px 20px 24px} }
+
+  /* ===== Tiles de resposta rápida (padrão widget) ===== */
+  .quick{padding:22px 0 6px}
+  .quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  @media (max-width:760px){ .quick-grid{grid-template-columns:1fr} }
+  .tile{background:var(--card);border-radius:20px;padding:18px;box-shadow:0 2px 12px rgba(0,0,0,.04);display:flex;gap:14px;align-items:flex-start}
+  .tile .ic{flex:0 0 auto;width:42px;height:42px;border-radius:12px;background:#e8f1fb;color:var(--accent);display:flex;align-items:center;justify-content:center}
+  .tile .ic svg{width:20px;height:20px}
+  .tile h3{font-size:13px;color:var(--muted);font-weight:600;margin-bottom:3px}
+  .tile p{font-size:15px;font-weight:600;line-height:1.35}
+  .tile p small{display:block;font-size:13px;font-weight:400;color:var(--muted)}
+  .badge-pendente{display:inline-block;background:#eef3f8;color:var(--accent-dark);font-size:11px;font-weight:600;padding:3px 9px;border-radius:999px;margin-top:6px}
+
+  /* ===== Seções ===== */
+  section.blk{padding:56px 0}
+  h2{font-size:clamp(24px,3.2vw,32px);letter-spacing:-0.02em;margin-bottom:10px}
+  .sub{color:var(--muted);max-width:44em;margin-bottom:30px}
+  /* Serviços: grade no desktop, carrossel com snap no mobile */
+  .svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .svc{background:var(--card);border-radius:var(--radius);padding:24px;box-shadow:0 2px 12px rgba(0,0,0,.04);transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+  .svc:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(0,0,0,.08)}
+  .svc .ico{width:44px;height:44px;border-radius:13px;background:#e8f1fb;color:var(--accent);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+  .svc .ico svg{width:22px;height:22px}
+  .svc h3{font-size:17px;margin-bottom:7px}
+  .svc p{font-size:14px;color:#424245}
+  @media (max-width:760px){
+    .svc-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 16px;margin:0;scrollbar-width:none}
+    .svc-grid::-webkit-scrollbar{display:none}
+    .svc{flex:0 0 82%;scroll-snap-align:start}
+    .hero-card img.bg{object-position:68% 25%}
+  }
+  /* Como funciona: seção escura estilo app */
+  .dark{background:#1d1d1f;color:#f5f5f7;border-radius:28px;padding:44px 28px}
+  .dark h2{color:#fff}
+  .dark .sub{color:#a1a1a6}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  @media (max-width:900px){ .steps{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:520px){ .steps{grid-template-columns:1fr} }
+  .step{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:22px}
+  .step .n{font-size:12px;font-weight:700;color:#8ec5ff;letter-spacing:.12em;margin-bottom:10px}
+  .step h3{font-size:16px;color:#fff;margin-bottom:6px}
+  .step p{font-size:13px;color:#c7c7cc}
+  /* Equipe pendente */
+  .pending{border:1.5px dashed var(--accent);border-radius:var(--radius);background:#eaf2fb;padding:28px}
+  .badge-pending{display:inline-block;background:var(--accent);color:#fff;font-size:11px;font-weight:600;letter-spacing:.04em;padding:5px 12px;border-radius:999px;margin-bottom:14px}
+  .pending h3{font-size:19px;margin-bottom:8px}
+  .pending p{font-size:14px;color:#333336;max-width:44em}
+  .pending-list{list-style:none;margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+  .pending-list li{font-size:13px;font-weight:500;background:#fff;border:1px solid rgba(0,102,204,.25);color:var(--accent-dark);padding:8px 13px;border-radius:999px}
+  /* Sala split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+  @media (max-width:860px){ .split{grid-template-columns:1fr} }
+  .split-img{border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3}
+  .split-img img{width:100%;height:100%;object-fit:cover}
+  /* FAQ acordeão nativo */
+  details.faq{border-radius:18px;background:var(--card);box-shadow:0 2px 12px rgba(0,0,0,.04);margin-bottom:10px;overflow:hidden}
+  details.faq summary{cursor:pointer;list-style:none;padding:18px 20px;font-weight:600;font-size:15px;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:56px}
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:"+";flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:#eef3f8;color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:400}
+  details.faq[open] summary::after{content:"−"}
+  details.faq p{padding:0 20px 18px;font-size:14px;color:#424245;max-width:46em}
+  /* Visite bento */
+  .visit-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:16px}
+  @media (max-width:860px){ .visit-grid{grid-template-columns:1fr} }
+  .visit-card{background:var(--card);border-radius:var(--radius);padding:24px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+  .visit-card h3{font-size:16px;margin-bottom:10px}
+  .visit-card p{font-size:14px;color:#333336}
+  .map-frame{width:100%;height:320px;border:0;border-radius:16px;margin-top:16px}
+  .big-link{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+  footer{padding:36px 0 110px;color:var(--muted);font-size:13px}
+  @media (min-width:761px){ footer{padding-bottom:36px} }
+  footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
+  /* Barra inferior de app (mobile) */
+  .appbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:50;display:none;background:rgba(255,255,255,.82);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);border:1px solid rgba(0,0,0,.08);border-radius:24px;box-shadow:0 12px 32px rgba(0,0,0,.16);padding:8px}
+  .appbar-in{display:flex}
+  .appbar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;text-decoration:none;color:var(--muted);font-size:11px;font-weight:500;padding:8px 4px;border-radius:16px;min-height:52px;justify-content:center}
+  .appbar a svg{width:21px;height:21px}
+  .appbar a.cta{background:var(--accent);color:#fff;font-weight:600}
+  @media (max-width:760px){ .appbar{display:block} body{padding-bottom:96px} }
+
+:root{
+    --bg:#fbf7f0; --surface:#f3ead9; --card:#ffffff; --ink:#1d1d1f; --muted:#6e6e73;
+    --accent:#b45309; --accent-dark:#92400e; --line:#e8dcc4; --warn-bg:#fff3cd; --warn-ink:#7a5c00;
+    --radius:28px;
+  }
+
+  body.layout-geriatria{font-size:18px}
+  .layout-geriatria .lead{font-size:20px}
+  .layout-geriatria h1{font-size:clamp(38px,5vw,56px)}
+  .layout-geriatria .svc p,.layout-geriatria .step p,.layout-geriatria .faq-item p,.layout-geriatria .visit-card p{font-size:17px;line-height:1.7}
+  .layout-geriatria .svc-big{background:var(--card);border-radius:24px;padding:28px;box-shadow:0 2px 12px rgba(0,0,0,.04);margin-bottom:14px;max-width:860px}
+  .layout-geriatria .btn{padding:16px 28px;font-size:17px}
+
+.kicker{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+
+  /* correcao v3: faixa de previa + acento legivel em fundo claro */
+  .preview-strip{background:#fff3cd;color:#7a5c00;font-size:13px;padding:8px 0;border-bottom:1px solid #e2c98b}
+  .preview-strip .wrap{display:flex;gap:8px 24px;flex-wrap:wrap}
+  .preview-strip strong{color:#5f4700}
+  .layout-geriatria .accent-word,.layout-onco .accent-word,.layout-endo .accent-word,.layout-psico .accent-word{color:var(--accent)}
+
+  .layout-geriatria .hero-split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  .layout-geriatria .hero-split .frame{border-radius:24px;overflow:hidden;aspect-ratio:4/3}
+  .layout-geriatria .hero-split .frame img{width:100%;height:100%;object-fit:cover}
+  @media (max-width:860px){.layout-geriatria .hero-split{grid-template-columns:1fr}}
+  .layout-geriatria .svc-big .ico{margin-bottom:14px}
+</style>
+<script type="application/ld+json">
+
+{"@context": "https://schema.org", "@type": "MedicalClinic", "name": "Centro Integrado de Geriatria e Gerontologia Aplicadas", "medicalSpecialty": "Geriatric", "address": {"@type": "PostalAddress", "streetAddress": "Rua Pedro de Magalhães, 122", "addressLocality": "Campinas", "addressRegion": "SP", "postalCode": "13015-027", "addressCountry": "BR"}, "telephone": "+551933952418", "description": "Centro integrado de geriatria e gerontologia em Campinas, SP. Consulta e acompanhamento com hora marcada para a melhor idade.", "potentialAction": {"@type": "ReserveAction", "name": "Agendar pelo WhatsApp", "target": "https://wa.me/551933952418?text=Ol%C3%A1%21%20Quero%20agendar%20uma%20consulta."}}
+
+</script>
+<script type="application/ld+json">
+
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Como agendar para um familiar?", "acceptedAnswer": {"@type": "Answer", "text": "Pelo WhatsApp (19) 3395-2418. Um familiar pode agendar e acompanhar a consulta."}}, {"@type": "Question", "name": "Onde fica a clínica?", "acceptedAnswer": {"@type": "Answer", "text": "Rua Pedro de Magalhães, 122, Cambuí, Campinas, SP, CEP 13015-027."}}, {"@type": "Question", "name": "O que levar na primeira consulta?", "acceptedAnswer": {"@type": "Answer", "text": "Documento, lista de medicamentos em uso, exames anteriores e a caderneta de saúde, se houver."}}, {"@type": "Question", "name": "Posso acompanhar a consulta do meu pai/mãe?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Traga a lista de medicamentos e dúvidas: acompanhar ajuda a equipe a montar o plano completo."}}]}
+
+</script>
+</head>
+<body id="topo" class="layout-geriatria">
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#topo">Centro Integrado de Geriatria<small>Campinas · SP</small></a>
+    <div class="top-actions">
+      <a class="top-phone" href="tel:+551933952418" aria-label="Ligar para Centro Integrado de Geriatria e Gerontologia Aplicadas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>(19) 3395-2418</span></a>
+      <a class="btn btn-sm" href="https://wa.me/551933952418?text=Ol%C3%A1%21%20Quero%20agendar%20uma%20consulta." target="_blank" rel="noopener">Agendar</a>
+    </div>
+  </div>
+  <nav class="chips" aria-label="Ir para"><div class="chips-in">
+    <a class="chip primary" href="#servicos">Serviços</a>
+    <a class="chip" href="#como-funciona">Como funciona</a>
+    <a class="chip" href="#equipe">Equipe</a>
+    <a class="chip" href="#duvidas">Dúvidas</a>
+    <a class="chip" href="#visite">Visite</a>
+    <a class="chip" href="https://wa.me/551933952418?text=Ol%C3%A1%21%20Quero%20agendar%20uma%20consulta." target="_blank" rel="noopener">WhatsApp</a>
+  </div></nav>
+</header>
+<div class="preview-strip"><div class="wrap"><span><strong>Prévia para aprovação da clínica.</strong> Dados de fontes públicas, sujeitos à confirmação.</span><span>Fotos ilustrativas (IA), trocadas pelas reais após a aprovação.</span></div></div>
+<main id="conteudo">
+<section class="hero"><div class="wrap"><div class="hero-split">
+      <div><p class="kicker">Cambuí · Campinas, SP</p><h1><span class="accent-word">Geriatria</span> em Campinas com paciência, hora marcada e cuidado para a melhor idade.</h1><p class="lead">O Centro Integrado de Geriatria e Gerontologia Aplicadas é um centro de geriatria e gerontologia no Cambuí, na Rua Pedro de Magalhães, 122. Você agenda pelo WhatsApp, com acompanhante bem-vindo, e tem retorno programado com a mesma equipe.</p>
+      <div class="hero-actions"><a class="btn" href="https://wa.me/551933952418?text=Ol%C3%A1%21%20Quero%20agendar%20uma%20consulta." target="_blank" rel="noopener">Agendar pelo WhatsApp</a><a class="btn btn-ghost" href="#servicos">Ver serviços</a></div></div>
+      <div class="frame"><img src="assets/photos/recepcao.jpg" alt="Foto ilustrativa da recepção do Centro Integrado de Geriatria e Gerontologia Aplicadas em Campinas" width="720" height="1280"></div>
+    </div></div></section>
+
+<section class="blk" id="servicos"><div class="wrap">
+  <h2>Serviços</h2><p class="sub">Confira como é o atendimento e o que já está identificado a partir do cadastro público da clínica.</p>
+  <div style="display:grid;gap:0"><article class="svc-big"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div><h3>Consulta com hora marcada</h3><p>Primeira consulta com tempo para ouvir o histórico completo de quem você ama.</p></article><article class="svc-big"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div><h3>Avaliação focada no idoso</h3><p>Revisão de medicações, exames e necessidades específicas da terceira idade.</p></article><article class="svc-big"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7"/><polyline points="21 3 21 9 15 9"/></svg></div><h3>Acompanhamento contínuo</h3><p>A mesma equipe do início ao fim, com retorno programado e atenção especializada.</p></article><article class="svc-big"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/><line x1="15.4" y1="6.5" x2="8.6" y2="10.5"/></svg></div><h3>Orientação à família</h3><p>A clínica orienta exames, cuidados e encaminhamentos para viver bem com mais longevidade.</p></article></div>
+</div></section>
+<section class="blk" id="como-funciona" style="padding-top:8px"><div class="wrap">
+  <h2>Como funciona</h2><p class="sub">Do primeiro contato pelo celular até o retorno programado.</p>
+  <div class="steps"><div class="step"><p class="n">PASSO 1</p><h3>Mensagem no WhatsApp</h3><p>Um familiar chama no (19) 3395-2418 e a equipe confirma o horário.</p></div><div class="step"><p class="n">PASSO 2</p><h3>Consulta com calma</h3><p>Histórico completo e revisão de medicações, com acompanhante bem-vindo.</p></div><div class="step"><p class="n">PASSO 3</p><h3>Plano de cuidado</h3><p>Cuidados e exames combinados com o paciente e a família.</p></div><div class="step"><p class="n">PASSO 4</p><h3>Retorno programado</h3><p>Reavaliação no prazo combinado, com a mesma equipe.</p></div></div>
+</div></section>
+<section class="blk" id="equipe" style="padding-top:8px"><div class="wrap">
+  <h2>Nossa equipe</h2><p class="sub">Quem atende você merece ser apresentado pelo nome — com a credencial real da clínica.</p>
+  <div class="pending"><span class="badge-pending">Incluído após a contratação</span>
+  <h3 style="font-size:18px;margin-bottom:8px">Apresentação do responsável</h3>
+  <p style="font-size:14px;color:#333336;max-width:44em">Este espaço foi reservado na página para apresentar, com nome, foto e registro profissional, quem conduz o atendimento. Nada aqui é simulação: entra somente informação verdadeira, fornecida pela clínica.</p>
+  <ul class="pending-list"><li>Nome do médico geriatra e CRM/SP</li><li>Título de especialista em geriatria (RQE), quando houver</li><li>Foto real da equipe e do espaço</li><li>Áreas de atendimento confirmadas pela clínica</li></ul></div>
+</div></section>
+<section class="blk" style="padding-top:8px"><div class="wrap split">
+  <div class="split-img"><img src="assets/photos/servicos.jpg" alt="Serviços da Centro Integrado de Geriatria e Gerontologia Aplicadas" width="720" height="1280" loading="lazy"></div>
+  <div><h2>Serviços da Centro Integrado de Geriatria e Gerontologia Aplicadas</h2><p class="sub" style="margin-bottom:20px">Avaliação completa e acompanhamento com paciência para a melhor idade.</p>
+  <a class="btn" href="https://wa.me/551933952418?text=Ol%C3%A1%21%20Quero%20agendar%20uma%20consulta." target="_blank" rel="noopener">Agendar pelo WhatsApp</a></div>
+</div></section>
+<section class="blk" id="duvidas" style="padding-top:8px"><div class="wrap">
+  <h2>Dúvidas frequentes</h2><p class="sub">As perguntas que mais chegam pelo WhatsApp da clínica.</p>
+  <div class="faq-item"><h3>Como agendar para um familiar?</h3><p>Pelo WhatsApp (19) 3395-2418. Um familiar pode agendar e acompanhar a consulta.</p></div><div class="faq-item"><h3>Onde fica a clínica?</h3><p>Rua Pedro de Magalhães, 122, Cambuí, Campinas, SP, CEP 13015-027.</p></div><div class="faq-item"><h3>O que levar na primeira consulta?</h3><p>Documento, lista de medicamentos em uso, exames anteriores e a caderneta de saúde, se houver.</p></div><div class="faq-item"><h3>Posso acompanhar a consulta do meu pai/mãe?</h3><p>Sim. Traga a lista de medicamentos e dúvidas: acompanhar ajuda a equipe a montar o plano completo.</p></div>
+</div></section>
+<section class="blk" id="visite" style="padding-top:8px"><div class="wrap">
+  <h2>Visite a clínica</h2><p class="sub">Estamos em Cambuí, em Campinas.</p>
+  <div class="visit-grid">
+    <div class="visit-card"><h3>Onde fica</h3>
+      <p>Rua Pedro de Magalhães, 122<br>Cambuí · Campinas, SP · CEP 13015-027</p>
+      <iframe class="map-frame" title="Mapa: Centro Integrado de Geriatria e Gerontologia Aplicadas, Rua Pedro de Magalhães, 122, Cambuí, Campinas" src="https://www.google.com/maps?q=Rua%20Pedro%20de%20Magalh%C3%A3es%2C%20122%2C%20Cambu%C3%AD%2C%20Campinas%20SP%2C%2013015-027&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      <p style="margin-top:12px"><a class="big-link" href="https://www.google.com/maps/search/?api=1&query=Centro+Integrado+de+Geriatria+e+Gerontologia+Aplicadas+Rua+Pedro+de+Magalh%C3%A3es+122+Campinas" target="_blank" rel="noopener">Abrir no Google Maps</a></p>
+    </div>
+    <div class="visit-card"><h3>Horários e convênios</h3>
+      <span class="badge-pending">Incluído após a contratação</span>
+      <p>Os horários de atendimento e os convênios aceitos serão publicados aqui exatamente como a clínica confirmar — sem chute. Enquanto isso, confirme a disponibilidade pelo WhatsApp.</p>
+      <h3 style="margin-top:22px">Falar com a clínica</h3>
+      <p>Telefone e WhatsApp: <a href="tel:+551933952418">(19) 3395-2418</a></p>
+      <p style="margin-top:16px"><a class="btn" href="https://wa.me/551933952418?text=Ol%C3%A1%21%20Quero%20agendar%20uma%20consulta." target="_blank" rel="noopener">Agendar pelo WhatsApp</a></p>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div><strong style="color:var(--ink)">Centro Integrado de Geriatria e Gerontologia Aplicadas</strong><br>Rua Pedro de Magalhães, 122 · Cambuí · Campinas, SP · CEP 13015-027</div>
+  <div>© 2026 Centro Integrado de Geriatria e Gerontologia Aplicadas<br>Página de prévia para aprovação da clínica. Fotos ilustrativas (IA).</div>
+</div></footer>
+<nav class="appbar" aria-label="Ações rápidas"><div class="appbar-in">
+  <a href="#topo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Início</a><a href="#servicos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>Serviços</a><a href="#equipe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Equipe</a>
+  <a class="cta" href="https://wa.me/551933952418?text=Ol%C3%A1%21%20Quero%20agendar%20uma%20consulta." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>Agendar</a>
+</div></nav>
+</body>
+</html>
